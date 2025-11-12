@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Activity Finder</title>
+</head>
+<body>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Almendra+SC&family=Anton&family=Comic+Relief:wght@400;700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Rubik+Bubbles&family=Story+Script&display=swap');
+    
+        @keyframes infinite-scroll{
+            0%{
+                background-position: 0 0;
+            }
+            100%{
+                background-position: -500px -500px;
+            }
+        }
+        body{
+            background-image: url("imgs/8091339.jpg");
+            background-repeat: repeat;
+            animation: infinite-scroll 30s linear infinite;
+        }
+        .title{
+            text-align:center;
+            font-family: 'Rubik Bubbles';
+            color:lightblue;
+              text-shadow:
+        /* top-left shadow */
+        -2px -2px 0 #000, 
+        /* top-right shadow */
+        2px -2px 0 #000,
+        /* bottom-left shadow */
+        -2px 2px 0 #000,
+        /* bottom-right shadow */
+        2px 2px 0 #000;
+        }
+        .list{
+            display: flex;
+        }
+        .content{
+            
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            background-color: bisque;
+            width:600px;
+            height:500px;
+
+
+        }
+
+        .text{
+            
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            font-family: 'Rubik Bubbles';
+        }
+        
+
+        .para{
+            font-size: 35px;
+        }
+
+    </style>
+
+    <h1 class="title">
+        Christmas Activity Finder
+    </h1>
+    <div class="list">
+        <div class="content">
+            <div class="text">
+                <h2 class="h2_text">Find an Activity</h2>
+            </div>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <div class="para">
+                <p id="para">Text Here</p>
+            </div>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <div class="button">
+                <button>Random Activity</button>
+            </div>
+        </div>
+
+    </div>
+
+
+   
+</body>
+</html>
