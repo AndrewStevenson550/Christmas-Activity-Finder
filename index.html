@@ -88,15 +88,42 @@
             <br>
             <br>
             <br>
-            <br>
+            
             <div class="button">
-                <button>Random Activity</button>
+                <button id="button">Random Activity</button>
             </div>
         </div>
 
     </div>
 
+    <script>
+        const button = document.getElementById("button");
+        const output = document.getElementById("para");
+        
+        const activities = [
+            "Sking",
+            "Build a snowman",
+            "get a Christmas tree",
+            "hang out with family and friends",
+            "get a gift for someone",
+            "open a gift",
+            "put up christmas lights",
+            "decorate Christmas tree",
+            "have a snow ball fight",
+            "Get some hot chocolate"
+        ];
 
+
+        function button_clicked(){
+            const random_output = Math.floor(Math.random() * activities.length)
+            const r_output = activities[random_output]
+            output.innerHTML = r_output;
+            console.log(Math.random(activities))
+            
+        }
+        button.addEventListener("click", button_clicked)
+
+    </script>
    
 </body>
 </html>
